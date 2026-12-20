@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<script>(function(){function fmt(a){if(a instanceof Error)return a.message;if(typeof a==="object"&&a!==null){try{return JSON.stringify(a)}catch(e){return String(a)}}return String(a)}function send(t,m,l){try{parent.postMessage({__stc:1,type:t,msg:m,line:l},"*")}catch(e){}}["log","info","warn","error"].forEach(function(m){var o=console[m];console[m]=function(){send(m,Array.prototype.map.call(arguments,fmt).join(" "));if(o)o.apply(console,arguments)}});window.addEventListener("error",function(e){send("error",e.message,e.lineno)});window.addEventListener("unhandledrejection",function(e){send("error","Promise: "+fmt(e.reason))});})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Елизавета — UGC Creator</title>
@@ -182,14 +181,9 @@
     white-space: nowrap;
   }
 
-  .edit-mode .block:hover .block-scale-badge {
-    display: block;
-  }
+  .edit-mode .block:hover .block-scale-badge { display: block; }
 
-  .edit-mode .editable-text {
-    cursor: text;
-    user-select: text;
-  }
+  .edit-mode .editable-text { cursor: text; user-select: text; }
 
   .editable-text[contenteditable="true"] {
     outline: 1.5px dashed rgba(255,200,0,0.8) !important;
@@ -201,8 +195,7 @@
   .edit-mode .block[data-type="add-brand"] { display: block; }
 
   .avatar {
-    width: 100px;
-    height: 100px;
+    width: 100px; height: 100px;
     border-radius: 50%;
     overflow: hidden;
     background: rgba(255,255,255,0.1);
@@ -215,24 +208,20 @@
 
   .avatar img {
     position: absolute;
-    left: 50%;
-    top: 50%;
+    left: 50%; top: 50%;
     transform: translate(-50%,-50%);
   }
 
   .header-info h1 {
     font-family: 'Franklin Gothic Heavy', 'Arial Black', 'Impact', sans-serif;
-    font-size: 48px;
-    font-weight: 900;
-    letter-spacing: -1px;
-    line-height: 1;
+    font-size: 48px; font-weight: 900;
+    letter-spacing: -1px; line-height: 1;
     margin-bottom: 6px;
   }
 
   .header-info .subtitle {
     font-family: 'Franklin Gothic Heavy', 'Arial Black', 'Impact', sans-serif;
-    font-size: 18px;
-    font-weight: 700;
+    font-size: 18px; font-weight: 700;
     opacity: 0.95;
   }
 
@@ -241,8 +230,7 @@
     border: 1.5px solid rgba(255,255,255,0.6);
     padding: 7px 22px;
     border-radius: 6px;
-    font-size: 14px;
-    font-weight: 500;
+    font-size: 14px; font-weight: 500;
     background: transparent;
     color: #fff;
     font-family: 'Cascadia Code', 'Consolas', monospace;
@@ -274,20 +262,17 @@
 
   .reviews-title {
     font-family: 'The Youngest Script', 'Caveat', cursive;
-    font-size: 56px;
-    font-weight: 700;
+    font-size: 56px; font-weight: 700;
     white-space: nowrap;
   }
 
   .arrow-image {
-    width: 120px;
-    height: 120px;
+    width: 120px; height: 120px;
     pointer-events: none;
   }
 
   .arrow-image img {
-    width: 100%;
-    height: 100%;
+    width: 100%; height: 100%;
     object-fit: contain;
   }
 
@@ -309,8 +294,7 @@
 
   .views-box .number {
     font-family: 'Franklin Gothic Heavy', 'Arial Black', 'Impact', sans-serif;
-    font-size: 52px;
-    font-weight: 900;
+    font-size: 52px; font-weight: 900;
     line-height: 1.1;
   }
 
@@ -334,8 +318,7 @@
   }
 
   .brand-circle {
-    width: 72px;
-    height: 72px;
+    width: 72px; height: 72px;
     border-radius: 50%;
     overflow: hidden;
     display: flex;
@@ -350,20 +333,17 @@
 
   .brand-circle img {
     position: absolute;
-    left: 50%;
-    top: 50%;
+    left: 50%; top: 50%;
     transform: translate(-50%,-50%);
   }
 
-  .brand-circle .brand-text { 
-    padding: 4px; 
-    line-height: 1.1;
+  .brand-circle .brand-text {
+    padding: 4px; line-height: 1.1;
     font-family: 'Franklin Gothic Heavy', 'Arial Black', sans-serif;
   }
 
   .add-brand-circle {
-    width: 72px;
-    height: 72px;
+    width: 72px; height: 72px;
     border-radius: 50%;
     border: 2px dashed rgba(255,255,255,0.4);
     background: transparent;
@@ -386,8 +366,7 @@
   }
 
   .grid-item {
-    width: 240px;
-    height: 320px;
+    width: 240px; height: 320px;
     background: #f5f0e8;
     border-radius: 3px;
     overflow: hidden;
@@ -398,19 +377,15 @@
   }
 
   .grid-item img, .grid-item video {
-    width: 100%;
-    height: 100%;
+    width: 100%; height: 100%;
     object-fit: cover;
     display: block;
   }
 
-  /* ===== VIDEO SOUND BUTTON ===== */
   .grid-item .video-sound-btn {
     position: absolute;
-    bottom: 10px;
-    right: 10px;
-    width: 36px;
-    height: 36px;
+    bottom: 10px; right: 10px;
+    width: 36px; height: 36px;
     border-radius: 50%;
     background: rgba(0,0,0,0.6);
     border: none;
@@ -427,18 +402,14 @@
     line-height: 1;
   }
 
-  .grid-item:hover .video-sound-btn {
-    display: flex;
-  }
-
+  .grid-item:hover .video-sound-btn { display: flex; }
   .grid-item .video-sound-btn:hover {
     background: rgba(0,0,0,0.85);
     transform: scale(1.1);
   }
 
   .grid-item .add-media-circle {
-    width: 44px;
-    height: 44px;
+    width: 44px; height: 44px;
     border-radius: 50%;
     border: 2px dashed rgba(0,0,0,0.25);
     background: rgba(255,255,255,0.5);
@@ -452,8 +423,7 @@
 
   .grid-item .media-type-badge {
     position: absolute;
-    top: 6px;
-    right: 6px;
+    top: 6px; right: 6px;
     background: rgba(0,0,0,0.6);
     color: #fff;
     padding: 3px 8px;
@@ -484,6 +454,7 @@
 
   #cropModal { z-index: 4000; }
   #passwordModal { z-index: 5000; }
+  #githubModal { z-index: 5000; }
 
   .modal {
     background: #fff;
@@ -494,10 +465,9 @@
     width: 90%;
   }
 
-  .modal h3 { 
-    margin-bottom: 14px; 
-    font-size: 17px; 
-    font-weight: 700;
+  .modal h3 {
+    margin-bottom: 14px;
+    font-size: 17px; font-weight: 700;
     font-family: 'Franklin Gothic Heavy', 'Arial Black', sans-serif;
   }
 
@@ -519,8 +489,7 @@
   }
 
   .modal input[type="color"] {
-    width: 100%;
-    height: 40px;
+    width: 100%; height: 40px;
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -550,6 +519,7 @@
   .modal-btn.primary { background: #333; color: #fff; }
   .modal-btn.secondary { background: #eee; color: #333; }
   .modal-btn.danger { background: #e74c3c; color: #fff; }
+  .modal-btn.github { background: #24292e; color: #fff; }
 
   .password-error {
     color: #e74c3c;
@@ -562,8 +532,7 @@
   .password-error.show { display: block; }
 
   .crop-area {
-    width: 300px;
-    height: 300px;
+    width: 300px; height: 300px;
     max-width: 100%;
     margin: 0 auto 16px;
     border-radius: 50%;
@@ -578,8 +547,7 @@
 
   .crop-area img {
     position: absolute;
-    left: 50%;
-    top: 50%;
+    left: 50%; top: 50%;
     transform-origin: center;
     user-select: none;
     -webkit-user-drag: none;
@@ -707,8 +675,7 @@
 
   .color-wheel-wrap {
     position: relative;
-    width: 200px;
-    height: 200px;
+    width: 200px; height: 200px;
     margin: 8px auto;
     border-radius: 50%;
     overflow: hidden;
@@ -717,15 +684,13 @@
   }
 
   .color-wheel-wrap canvas {
-    width: 100%;
-    height: 100%;
+    width: 100%; height: 100%;
     display: block;
   }
 
   .color-wheel-wrap .cw-indicator {
     position: absolute;
-    width: 14px;
-    height: 14px;
+    width: 14px; height: 14px;
     border: 2px solid #fff;
     border-radius: 50%;
     pointer-events: none;
@@ -741,8 +706,7 @@
   }
 
   .te-color-swatch {
-    width: 36px;
-    height: 36px;
+    width: 36px; height: 36px;
     border-radius: 6px;
     border: 2px solid #555;
   }
@@ -812,17 +776,7 @@
 
   .notification.show { transform: translateX(-50%) translateY(0); }
 
-  #avatarInput, #brandImageInput, #mediaFileInput, #arrowInput, #bgInput, #fontFileInput { display: none; }
-</style>
-<style>
-.cards { display: flex; gap: 16px; padding: 16px; flex-wrap: wrap; }
-.card {
-    flex: 1 1 180px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    padding: 12px;
-    box-shadow: 0 2px 6px rgba(0,0,0,.1);
-}
+  #avatarInput, #brandImageInput, #mediaFileInput, #arrowInput, #bgInput, #fontFileInput, #loadProjectInput { display: none; }
 </style>
 </head>
 <body>
@@ -837,6 +791,9 @@
     <span id="bgZoomValue">100%</span>
   </div>
   <button onclick="resetBg()">↺ Сбросить фон</button>
+  <button onclick="exportProject()" style="background:#2196F3;color:#fff;">💾 Скачать JSON</button>
+  <button onclick="document.getElementById('loadProjectInput').click()" style="background:#FF9800;color:#fff;">📂 Загрузить JSON</button>
+  <button onclick="openGithubModal()" style="background:#24292e;color:#fff;">🚀 Сохранить в GitHub</button>
   <button onclick="resetAll()" style="background:#e74c3c;color:#fff;">↺ Сбросить всё</button>
 </div>
 
@@ -846,6 +803,7 @@
 <input type="file" id="arrowInput" accept="image/*">
 <input type="file" id="bgInput" accept="image/*">
 <input type="file" id="fontFileInput" accept=".ttf,.otf,.woff,.woff2" multiple>
+<input type="file" id="loadProjectInput" accept=".json" onchange="importProject(event)">
 
 <div id="canvasWrapper">
   <div id="canvasContainer">
@@ -1047,6 +1005,7 @@
   </div>
 </div>
 
+<!-- Password Modal -->
 <div class="modal-overlay" id="passwordModal">
   <div class="modal">
     <h3>🔐 Доступ к редактированию</h3>
@@ -1056,6 +1015,26 @@
     <div class="modal-buttons">
       <button class="modal-btn secondary" onclick="closePasswordModal()">Отмена</button>
       <button class="modal-btn primary" onclick="checkPassword()">Войти</button>
+    </div>
+  </div>
+</div>
+
+<!-- GitHub Modal -->
+<div class="modal-overlay" id="githubModal">
+  <div class="modal">
+    <h3>🚀 Сохранить в GitHub</h3>
+    <p style="font-size:12px;color:#666;margin-bottom:12px;">
+      Для сохранения изменений в репозиторий нужен Personal Access Token.<br>
+      <a href="https://github.com/settings/tokens" target="_blank" style="color:#2196F3;">Создать токен →</a>
+    </p>
+    <input type="text" id="ghUsername" placeholder="GitHub username">
+    <input type="text" id="ghRepo" placeholder="Repository name">
+    <input type="text" id="ghBranch" placeholder="Branch (обычно main)" value="main">
+    <input type="password" id="ghToken" placeholder="Personal Access Token">
+    <div class="password-error" id="githubError"></div>
+    <div class="modal-buttons">
+      <button class="modal-btn secondary" onclick="closeGithubModal()">Отмена</button>
+      <button class="modal-btn github" onclick="saveToGithub()">💾 Сохранить</button>
     </div>
   </div>
 </div>
@@ -1202,6 +1181,285 @@
   const CANVAS_WIDTH = 900;
   const CANVAS_HEIGHT = 1900;
 
+  // ===== GITHUB API =====
+  function openGithubModal() {
+    // Загружаем сохранённые данные
+    const saved = localStorage.getItem('github-config');
+    if (saved) {
+      const config = JSON.parse(saved);
+      document.getElementById('ghUsername').value = config.username || '';
+      document.getElementById('ghRepo').value = config.repo || '';
+      document.getElementById('ghBranch').value = config.branch || 'main';
+      document.getElementById('ghToken').value = config.token || '';
+    }
+    document.getElementById('githubError').textContent = '';
+    document.getElementById('githubModal').classList.add('active');
+  }
+
+  function closeGithubModal() {
+    document.getElementById('githubModal').classList.remove('active');
+  }
+
+  async function saveToGithub() {
+    const username = document.getElementById('ghUsername').value.trim();
+    const repo = document.getElementById('ghRepo').value.trim();
+    const branch = document.getElementById('ghBranch').value.trim() || 'main';
+    const token = document.getElementById('ghToken').value.trim();
+    const errorEl = document.getElementById('githubError');
+
+    if (!username || !repo || !token) {
+      errorEl.textContent = 'Заполни все поля';
+      errorEl.classList.add('show');
+      return;
+    }
+
+    // Сохраняем конфиг
+    localStorage.setItem('github-config', JSON.stringify({ username, repo, branch, token }));
+
+    errorEl.textContent = 'Сохраняю...';
+    errorEl.classList.add('show');
+    errorEl.style.color = '#666';
+
+    try {
+      // Собираем данные проекта
+      const projectData = exportProjectData();
+      const content = btoa(unescape(encodeURIComponent(JSON.stringify(projectData, null, 2))));
+
+      // Получаем SHA файла если он существует
+      let sha = null;
+      try {
+        const checkRes = await fetch(`https://api.github.com/repos/${username}/${repo}/contents/portfolio-data.json?ref=${branch}`, {
+          headers: { 'Authorization': `token ${token}` }
+        });
+        if (checkRes.ok) {
+          const checkData = await checkRes.json();
+          sha = checkData.sha;
+        }
+      } catch (e) {}
+
+      // Создаём/обновляем файл
+      const body = {
+        message: 'Update portfolio data - ' + new Date().toISOString(),
+        content: content,
+        branch: branch
+      };
+      if (sha) body.sha = sha;
+
+      const res = await fetch(`https://api.github.com/repos/${username}/${repo}/contents/portfolio-data.json`, {
+        method: 'PUT',
+        headers: {
+          'Authorization': `token ${token}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(body)
+      });
+
+      if (res.ok) {
+        errorEl.textContent = '✓ Сохранено в GitHub!';
+        errorEl.style.color = '#4CAF50';
+        showNotification('Изменения сохранены в репозиторий!');
+        setTimeout(() => closeGithubModal(), 1500);
+      } else {
+        const err = await res.json();
+        errorEl.textContent = 'Ошибка: ' + (err.message || res.status);
+        errorEl.style.color = '#e74c3c';
+      }
+    } catch (err) {
+      errorEl.textContent = 'Ошибка: ' + err.message;
+      errorEl.style.color = '#e74c3c';
+    }
+  }
+
+  async function loadFromGithub() {
+    const saved = localStorage.getItem('github-config');
+    if (!saved) return false;
+
+    const config = JSON.parse(saved);
+    if (!config.username || !config.repo || !config.token) return false;
+
+    try {
+      const res = await fetch(`https://api.github.com/repos/${config.username}/${config.repo}/contents/portfolio-data.json?ref=${config.branch || 'main'}`, {
+        headers: { 'Authorization': `token ${config.token}` }
+      });
+
+      if (res.ok) {
+        const data = await res.json();
+        const content = JSON.parse(decodeURIComponent(escape(atob(data.content))));
+        importProjectData(content);
+        return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function exportProjectData() {
+    const data = {
+      version: 2,
+      exportedAt: new Date().toISOString(),
+      blocks: [],
+      bg: bgState,
+      avatarCrop: avatarCrop,
+      brandCrops: brandCrops,
+      brandIdCounter: brandIdCounter,
+      customFonts: customFonts.map(f => ({ name: f.name, data: f.data }))
+    };
+
+    document.querySelectorAll('#canvas .block').forEach(block => {
+      const blockData = {
+        id: block.id,
+        type: block.dataset.type,
+        left: block.style.left,
+        top: block.style.top,
+        scale: parseFloat(block.dataset.scale || 1),
+        html: block.innerHTML
+      };
+
+      if (block.dataset.type === 'brand') {
+        const circle = block.querySelector('.brand-circle');
+        if (circle) blockData.brandBg = circle.style.background || circle.style.backgroundColor;
+        blockData.brandId = block.dataset.brandId;
+      }
+
+      if (block.dataset.type === 'social') {
+        const link = block.querySelector('a');
+        if (link) blockData.href = link.href;
+      }
+
+      data.blocks.push(blockData);
+    });
+
+    return data;
+  }
+
+  function importProjectData(data) {
+    if (!data.blocks || !Array.isArray(data.blocks)) {
+      showNotification('Неверный формат данных');
+      return;
+    }
+
+    if (data.bg) {
+      bgState = data.bg;
+      if (bgState.src) {
+        const img = document.getElementById('bgImage');
+        img.onload = function() {
+          bgState.naturalWidth = img.naturalWidth;
+          bgState.naturalHeight = img.naturalHeight;
+          updateBgTransform();
+        };
+        img.src = bgState.src;
+        img.style.display = 'block';
+      }
+    }
+
+    if (data.avatarCrop) {
+      avatarCrop = data.avatarCrop;
+      renderAvatar();
+    }
+
+    if (data.brandCrops) brandCrops = data.brandCrops;
+    if (data.brandIdCounter) brandIdCounter = data.brandIdCounter;
+
+    if (data.customFonts && Array.isArray(data.customFonts)) {
+      data.customFonts.forEach(cf => {
+        const fontFace = new FontFace(cf.name, cf.data);
+        fontFace.load().then(function(loadedFace) {
+          document.fonts.add(loadedFace);
+          customFonts.push({ name: cf.name, data: cf.data });
+          const opt = document.createElement('option');
+          opt.value = `'${cf.name}'`;
+          opt.textContent = cf.name;
+          document.getElementById('teFontFamily').appendChild(opt);
+          renderFontList();
+        }).catch(() => {});
+      });
+    }
+
+    document.querySelectorAll('#canvas .block').forEach(b => b.remove());
+
+    data.blocks.forEach(blockData => {
+      const block = document.createElement('div');
+      block.className = 'block';
+      block.id = blockData.id;
+      block.style.left = blockData.left;
+      block.style.top = blockData.top;
+      block.dataset.type = blockData.type;
+      block.dataset.scale = blockData.scale || 1;
+
+      if (blockData.scale && blockData.scale !== 1) {
+        block.style.transform = `scale(${blockData.scale})`;
+      }
+
+      if (blockData.type === 'brand') block.dataset.brandId = blockData.brandId;
+      if (blockData.type === 'grid') block.dataset.gridId = blockData.gridId;
+
+      block.innerHTML = blockData.html;
+
+      if (blockData.type === 'brand') {
+        const circle = block.querySelector('.brand-circle');
+        if (circle && blockData.brandBg) circle.style.background = blockData.brandBg;
+        if (circle) circle.onclick = function(ev) { editBrand(this, ev); };
+        if (brandCrops[blockData.id]) renderBrandCircle(circle, blockData.id);
+      }
+
+      if (blockData.type === 'social') {
+        const link = block.querySelector('a');
+        if (link && blockData.href) link.href = blockData.href;
+        if (link) link.style.pointerEvents = isEditMode ? 'none' : 'auto';
+      }
+
+      if (blockData.type === 'grid') {
+        const item = block.querySelector('.grid-item');
+        if (item) item.onclick = function(ev) { addMediaToGrid(this, ev); };
+      }
+
+      if (blockData.type === 'avatar') {
+        const avatar = block.querySelector('.avatar');
+        if (avatar) avatar.onclick = function(ev) { changeAvatar(ev); };
+      }
+
+      if (blockData.type === 'arrow') {
+        const arrowImg = block.querySelector('.arrow-image');
+        if (arrowImg) arrowImg.onclick = function(ev) { changeArrow(ev); };
+      }
+
+      document.getElementById('canvas').appendChild(block);
+    });
+
+    savePositions();
+    saveBgState();
+    showNotification('Проект загружен из GitHub!');
+  }
+
+  function exportProject() {
+    const data = exportProjectData();
+    const json = JSON.stringify(data, null, 2);
+    const blob = new Blob([json], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'portfolio-elizaveta-' + Date.now() + '.json';
+    a.click();
+    URL.revokeObjectURL(url);
+    showNotification('JSON файл скачан!');
+  }
+
+  function importProject(event) {
+    const file = event.target.files[0];
+    if (!file) return;
+
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      try {
+        const data = JSON.parse(e.target.result);
+        importProjectData(data);
+      } catch (err) {
+        showNotification('Ошибка загрузки: ' + err.message);
+      }
+    };
+    reader.readAsText(file);
+    event.target.value = '';
+  }
+
   function requestEdit() {
     if (isEditMode) {
       closeTextEditor();
@@ -1275,7 +1533,19 @@
   }
 
   window.addEventListener('resize', fitCanvas);
-  window.addEventListener('load', fitCanvas);
+  window.addEventListener('load', function() {
+    fitCanvas();
+    loadSavedPositions();
+    loadBgState();
+    // Пытаемся загрузить из GitHub
+    loadFromGithub().then(loaded => {
+      if (loaded) {
+        console.log('Данные загружены из GitHub');
+      } else {
+        console.log('GitHub данные не найдены, используем localStorage');
+      }
+    });
+  });
 
   document.addEventListener('wheel', function(e) {
     if (!isEditMode) return;
@@ -1876,7 +2146,6 @@
         video.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block;';
         item.appendChild(video);
 
-        // Кнопка звука
         const soundBtn = document.createElement('button');
         soundBtn.className = 'video-sound-btn';
         soundBtn.innerHTML = '🔇';
@@ -1889,9 +2158,7 @@
         };
         item.appendChild(soundBtn);
 
-        // Пытаемся запустить
         video.play().catch(() => {
-          // Если autoplay заблокирован — ждём первого клика
           item.addEventListener('click', function() { video.play(); }, { once: true });
         });
 
@@ -1937,7 +2204,7 @@
 
   document.querySelectorAll('.modal-overlay').forEach(overlay => {
     overlay.addEventListener('click', function(e) {
-      if (e.target === this && this.id !== 'cropModal' && this.id !== 'passwordModal') this.classList.remove('active');
+      if (e.target === this && this.id !== 'cropModal' && this.id !== 'passwordModal' && this.id !== 'githubModal') this.classList.remove('active');
     });
   });
 
@@ -2045,9 +2312,7 @@
   }
 
   function applyColorToText(hex) {
-    if (currentTextEl) {
-      currentTextEl.style.color = hex;
-    }
+    if (currentTextEl) currentTextEl.style.color = hex;
   }
 
   let cwDragging = false;
@@ -2126,7 +2391,7 @@
 
           renderFontList();
           showNotification('Шрифт загружен: ' + file.name);
-        }).catch(function(err) {
+        }).catch(function() {
           showNotification('Ошибка загрузки шрифта');
         });
       };
@@ -2214,11 +2479,6 @@
     if (textEditor.classList.contains('visible') && !textEditor.contains(e.target) && !e.target.classList.contains('editable-text')) {
       closeTextEditor();
     }
-  });
-
-  window.addEventListener('load', function() {
-    loadSavedPositions();
-    loadBgState();
   });
 </script>
 
